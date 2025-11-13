@@ -1,0 +1,83 @@
+{
+  "tool": "twscrape",
+  "collected_at": "2025-08-27T16:10:09.650232+05:30",
+  "users": [
+    {
+      "username": "financial_expert",
+      "tweet_count": 3,
+      "tweets": [
+        {
+          "id": 1654321098765432100,
+          "username": "financial_expert",
+          "user_id": "101010101",
+          "url": "https://twitter.com/financial_expert/status/1654321098765432100",
+          "date": "2025-08-27T15:00:00+05:30",
+          "content": "The stock market is incredibly bullish. Just went long on $NVDA after their amazing earnings report. #investing",
+          "lang": "en",
+          "like_count": 550,
+          "retweet_count": 125,
+          "reply_count": 40,
+          "quote_count": 12
+        },
+        {
+          "id": 1654321098765432101,
+          "username": "financial_expert",
+          "user_id": "101010101",
+          "url": "https://twitter.com/financial_expert/status/1654321098765432101",
+          "date": "2025-08-27T15:30:00+05:30",
+          "content": "Bearish on the current economic outlook. Considering shorting $SPY. Stay cautious out there.",
+          "lang": "en",
+          "like_count": 310,
+          "retweet_count": 75,
+          "reply_count": 25,
+          "quote_count": 8
+        },
+        {
+          "id": 1654321098765432102,
+          "username": "financial_expert",
+          "user_id": "101010101",
+          "url": "https://twitter.com/financial_expert/status/1654321098765432102",
+          "date": "2025-08-27T15:50:00+05:30",
+          "content": "Holding my position in $AAPL for now. It seems to be in a neutral phase.",
+          "lang": "en",
+          "like_count": 420,
+          "retweet_count": 95,
+          "reply_count": 30,
+          "quote_count": 10
+        }
+      ]
+    },
+    {
+      "username": "crypto_whiz",
+      "tweet_count": 2,
+      "tweets": [
+        {
+          "id": 1654321098765432103,
+          "username": "crypto_whiz",
+          "user_id": "202020202",
+          "url": "https://twitter.com/crypto_whiz/status/1654321098765432103",
+          "date": "2025-08-27T16:00:00+05:30",
+          "content": "The Bitcoin halving is approaching! Buying more $BTC, this is going to be huge! #crypto",
+          "lang": "en",
+          "like_count": 1500,
+          "retweet_count": 600,
+          "reply_count": 200,
+          "quote_count": 60
+        },
+        {
+          "id": 1654321098765432104,
+          "username": "crypto_whiz",
+          "user_id": "202020202",
+          "url": "https://twitter.com/crypto_whiz/status/1654321098765432104",
+          "date": "2025-08-27T16:10:00+05:30",
+          "content": "The latest news on $ETH security is troubling. I'm worried about my holdings.",
+          "lang": "en",
+          "like_count": 280,
+          "retweet_count": 85,
+          "reply_count": 35,
+          "quote_count": 15
+        }
+      ]
+    }
+  ]
+}
